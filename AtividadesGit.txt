@@ -1,0 +1,35 @@
+1.  O que é o Git?
+Git é um sistema de versão distribuída, onde quando fazemos um script de um sistema que estamos criando ou alterando localmente, também pode se dizer que o Git funciona como um armazenador local de código, sendo assim ele é ótimo em vários aspectos como: você não perde seus códigos pois estão armazenados localmente, facilita também a questão de analise de outro desenvolvedor referente ao seu código e também na segurança, pois não esta totalmente exposto, também controla versões de arquivos e permitir que várias pessoas trabalhem no mesmo projeto sem conflitos.
+
+
+2.  Para que serve o GitHub?
+serve como uma plataforma de hospedagem de repositórios Git,pode se criar repositórios para armazenar projetos,analisar e colaborar com outros softwares livres hospedados, seguir desenvolvedores famosos,serve como uma "rede social" dos desenvolvedores onde cada um pode se comunicar e auxiliar nos repositórios dos projetos entre si, pode-se dizer também que é uma ótima plataforma para analise de grandes empresas que esta a procura de ótimos desenvolvedores 
+
+
+4.  O que é um commit?
+
+Um commit é um registro de alterações em um sistema de controle de versão, como o Git, ele é muito utilizado quando se quer: salvar as mudanças no histórico de um projeto, deixar uma mensagem importante referente ao que foi alterado, popde ate criar um ponto onde pode voltar no tempo entre as versões, Permite acompanhar evolução e identificar erros,Mantém um histórico organizado das mudanças
+
+
+5.  Para que serve o comando git add?
+É um comando onde prepara os arquivos para serem transferidos para o commit, aquilo que for alterado passará por uma área de preparação que conecta ao Git indicando o que será alterado no próximo commit, ao alterar os arquivos nesse comando o projeto ficara modificado como se fosse uma forma de vc "alinhar" a estrutura do seu projeto aonde tudo será salvado no histórico 
+
+6.  O que o comando git push faz?
+Depois de fazer os commits o Git Push serve como um comando para "puxar" seu commit e publicar as alterações feitas de froma totalmente remota para que os desenvolvedores possam acessa-las, também muito utilizado para fazer backup dos commits
+
+
+7.  O que significa “clonar um repositório”?
+Clonar um repositório significa criar uma cópia completa de um repositório remoto no seu computador, pode ser baixado todos os arquivos do projeto, todo o histórico dos commits e também as configurações básicas do seu repositório 
+
+
+
+8.  O que é uma branch?
+É uma linha independente de desenvolvimento dentro de um repositório Git, uma ramificação que permite que você trabalhe em novas funcionalidades, correções ou testes sem alterar a branch principal ate que o trabalho esteja pronto
+
+9.  O que é um Pull ?
+É a ação de buscar e integrar as alterações do repositório remoto para o seu repositório local,ele baixa as mudanças do repositório remoto e mescla essas mudanças com a sua branch atual ou seja, ele atualiza seu trabalho local com o que outras pessoas já enviaram para o repositório remoto. É essencial utilizar esse comando antes de começar a trabalhar, para garantir que você está atualizado antes de dar um git push, para evitar conflitos
+
+
+
+10. Qual a diferença entre Git e GitHub?
+Git e Github apesar de serem pareidos nos nomes, são bem diferentes em suas respectivas ações, Git por exemplo pode ser utilizado totalmente offline, voce pode registrar alterações no codigo, reverter midanças, comparar as versões e trabalhar em projetos de forma organizada. já o Github é uma plataforma online que hospeda os repositorios Git na nuvem, mas tambem tem seus beneficios ao utiliza-lo: facilita a colaboração entre desenvolvedores, controlar alterações no codigo,documentar e organizar o desenvolvimento, pode ser acessado de qualquer lugar desde que esteja online, é uma plataforma com otima seguranca em questão de acesso e permissões 
